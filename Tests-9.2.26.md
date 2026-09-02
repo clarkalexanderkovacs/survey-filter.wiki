@@ -8,18 +8,12 @@ As of 9.2.26 the baseline survey-filter pipeline has been created and successful
 ## Simple output table
 The following table is contained in the file `/outputs/checks.xlsx`. This table contains only respondent prolific id's and their status for the five main survey checks. To see all data that would be collected from respondents, see `/data/all.RData` and `/data/main.RData`.
 
-<html>
-<body>
-<!--StartFragment--><!-- obsidian -->
 Prolific id | Pass video | Pass attention | Pass typing | Pass speed | Pass ip | Notes
 -- | -- | -- | -- | -- | -- | --
 1 | 1 | 1 | 1 | 1 | 1 | Fully accurate
 2 | 1 | 0 | 0 | 1 | 0 | Copy and pasted answer to color check from Gemini
 3 | 0 | 1 | 0 | 0 | 0 | Filled out the video check incorrectly
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## Sample terminal output from [`/code/main.R`](/code/main.R)
 
