@@ -26,8 +26,6 @@ Prolific id | Pass video | Pass attention | Pass typing | Pass speed | Pass ip |
 The following text represents the automatic output in the terminal after running [`/code/main.R`](/code/main.R) and corresponds to the three scenarios above. 
 
 ```
-
-  ```text
 DATA QUALITY REPORT
 =================================================================
 Generated : 02 Sep 2026  13:43:30
