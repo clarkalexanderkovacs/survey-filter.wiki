@@ -1,1 +1,1 @@
-# This wiki documents progress and updates on the repository. 
+This wiki documents progress and updates on the repository. 
