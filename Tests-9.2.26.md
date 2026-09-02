@@ -26,9 +26,6 @@ Prolific id | Pass video | Pass attention | Pass typing | Pass speed | Pass ip |
 The following text represents the automatic output in the terminal after running [`/code/main.R`](/code/main.R) and corresponds to the three scenarios above. 
 
 ```
-<details>
-
-<summary>Sample terminal output</summary>
 
   ```text
 DATA QUALITY REPORT
@@ -107,7 +104,7 @@ checks.xlsx: 4 respondents
   pass_ip         passed 1 / 4
   all five        1 / 4
   ```
-</details>
+
 
 
 
